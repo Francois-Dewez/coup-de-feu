@@ -1,0 +1,1 @@
+{"name":"Coup de feu","short_name":"Coup de feu","description":"Jeu de révision DevOps","lang":"fr","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#0b3d3a","theme_color":"#0b3d3a","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
